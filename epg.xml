@@ -3,36 +3,6 @@
   <channel id="jungo.pinoy.epg">
     <display-name>Jungo Pinoy</display-name>
   </channel>
-  <programme start="20261227060000 +0800" stop="20261227070000 +0800" channel="jungo.pinoy.epg">
-    <title>StarGazeMuzik</title>
-  </programme>
-  <programme start="20261227070000 +0800" stop="20261227080000 +0800" channel="jungo.pinoy.epg">
-    <title>Fanpick</title>
-  </programme>
-  <programme start="20261227080000 +0800" stop="20261227100000 +0800" channel="jungo.pinoy.epg">
-    <title>HallyStage</title>
-  </programme>
-  <programme start="20261227100000 +0800" stop="20261227120000 +0800" channel="jungo.pinoy.epg">
-    <title>StarGazeMuzik</title>
-  </programme>
-  <programme start="20261227120000 +0800" stop="20261227140000 +0800" channel="jungo.pinoy.epg">
-    <title>Scream Flix</title>
-  </programme>
-  <programme start="20261227140000 +0800" stop="20261227160000 +0800" channel="jungo.pinoy.epg">
-    <title>Jungo Pinoy Presents</title>
-  </programme>
-  <programme start="20261227160000 +0800" stop="20261227180000 +0800" channel="jungo.pinoy.epg">
-    <title>StarGazeMuzik</title>
-  </programme>
-  <programme start="20261227180000 +0800" stop="20261227200000 +0800" channel="jungo.pinoy.epg">
-    <title>Scream Flix</title>
-  </programme>
-  <programme start="20261227200000 +0800" stop="20261227220000 +0800" channel="jungo.pinoy.epg">
-    <title>Jungo Pinoy Presents</title>
-  </programme>
-  <programme start="20261227220000 +0800" stop="20261228000000 +0800" channel="jungo.pinoy.epg">
-    <title>HallyStage</title>
-  </programme>
   <programme start="20261228060000 +0800" stop="20261228070000 +0800" channel="jungo.pinoy.epg">
     <title>StarGazeMuzik</title>
   </programme>
@@ -331,6 +301,36 @@
     <title>Jungo Pinoy Presents</title>
   </programme>
   <programme start="20270102220000 +0800" stop="20270103000000 +0800" channel="jungo.pinoy.epg">
+    <title>HallyStage</title>
+  </programme>
+  <programme start="20270103060000 +0800" stop="20270103070000 +0800" channel="jungo.pinoy.epg">
+    <title>StarGazeMuzik</title>
+  </programme>
+  <programme start="20270103070000 +0800" stop="20270103080000 +0800" channel="jungo.pinoy.epg">
+    <title>Fanpick</title>
+  </programme>
+  <programme start="20270103080000 +0800" stop="20270103100000 +0800" channel="jungo.pinoy.epg">
+    <title>HallyStage</title>
+  </programme>
+  <programme start="20270103100000 +0800" stop="20270103120000 +0800" channel="jungo.pinoy.epg">
+    <title>StarGazeMuzik</title>
+  </programme>
+  <programme start="20270103120000 +0800" stop="20270103140000 +0800" channel="jungo.pinoy.epg">
+    <title>Scream Flix</title>
+  </programme>
+  <programme start="20270103140000 +0800" stop="20270103160000 +0800" channel="jungo.pinoy.epg">
+    <title>Jungo Pinoy Presents</title>
+  </programme>
+  <programme start="20270103160000 +0800" stop="20270103180000 +0800" channel="jungo.pinoy.epg">
+    <title>StarGazeMuzik</title>
+  </programme>
+  <programme start="20270103180000 +0800" stop="20270103200000 +0800" channel="jungo.pinoy.epg">
+    <title>Scream Flix</title>
+  </programme>
+  <programme start="20270103200000 +0800" stop="20270103220000 +0800" channel="jungo.pinoy.epg">
+    <title>Jungo Pinoy Presents</title>
+  </programme>
+  <programme start="20270103220000 +0800" stop="20270104000000 +0800" channel="jungo.pinoy.epg">
     <title>HallyStage</title>
   </programme>
 </tv>
