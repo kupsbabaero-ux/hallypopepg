@@ -3,60 +3,6 @@
   <channel id="jungo.pinoy.epg">
     <display-name>Jungo Pinoy</display-name>
   </channel>
-  <programme start="20270101060000 +0800" stop="20270101070000 +0800" channel="jungo.pinoy.epg">
-    <title>StarGazeMuzik</title>
-  </programme>
-  <programme start="20270101070000 +0800" stop="20270101073000 +0800" channel="jungo.pinoy.epg">
-    <title>Mr. Hashtag</title>
-  </programme>
-  <programme start="20270101073000 +0800" stop="20270101080000 +0800" channel="jungo.pinoy.epg">
-    <title>Innerview</title>
-  </programme>
-  <programme start="20270101080000 +0800" stop="20270101100000 +0800" channel="jungo.pinoy.epg">
-    <title>HallyStage</title>
-  </programme>
-  <programme start="20270101100000 +0800" stop="20270101110000 +0800" channel="jungo.pinoy.epg">
-    <title>StarGazeMuzik</title>
-  </programme>
-  <programme start="20270101110000 +0800" stop="20270101113000 +0800" channel="jungo.pinoy.epg">
-    <title>Hallypop Hits</title>
-  </programme>
-  <programme start="20270101113000 +0800" stop="20270101120000 +0800" channel="jungo.pinoy.epg">
-    <title>Hallypop Lokal</title>
-  </programme>
-  <programme start="20270101120000 +0800" stop="20270101140000 +0800" channel="jungo.pinoy.epg">
-    <title>Scream Flix</title>
-  </programme>
-  <programme start="20270101140000 +0800" stop="20270101150000 +0800" channel="jungo.pinoy.epg">
-    <title>StarGazeMuzik</title>
-  </programme>
-  <programme start="20270101150000 +0800" stop="20270101160000 +0800" channel="jungo.pinoy.epg">
-    <title>Innerview</title>
-  </programme>
-  <programme start="20270101160000 +0800" stop="20270101180000 +0800" channel="jungo.pinoy.epg">
-    <title>HallyStage</title>
-  </programme>
-  <programme start="20270101180000 +0800" stop="20270101190000 +0800" channel="jungo.pinoy.epg">
-    <title>Fanpick</title>
-  </programme>
-  <programme start="20270101190000 +0800" stop="20270101193000 +0800" channel="jungo.pinoy.epg">
-    <title>Hallypop Hits</title>
-  </programme>
-  <programme start="20270101193000 +0800" stop="20270101200000 +0800" channel="jungo.pinoy.epg">
-    <title>Hallypop Lokal</title>
-  </programme>
-  <programme start="20270101200000 +0800" stop="20270101220000 +0800" channel="jungo.pinoy.epg">
-    <title>Scream Flix</title>
-  </programme>
-  <programme start="20270101220000 +0800" stop="20270101230000 +0800" channel="jungo.pinoy.epg">
-    <title>StarGazeMuzik</title>
-  </programme>
-  <programme start="20270101230000 +0800" stop="20270101233000 +0800" channel="jungo.pinoy.epg">
-    <title>Hallypop Fresh</title>
-  </programme>
-  <programme start="20270101233000 +0800" stop="20270102000000 +0800" channel="jungo.pinoy.epg">
-    <title>TBA</title>
-  </programme>
   <programme start="20270102060000 +0800" stop="20270102070000 +0800" channel="jungo.pinoy.epg">
     <title>StarGazeMuzik</title>
   </programme>
@@ -331,6 +277,60 @@
     <title>Hallypop Fresh</title>
   </programme>
   <programme start="20270107233000 +0800" stop="20270108000000 +0800" channel="jungo.pinoy.epg">
+    <title>TBA</title>
+  </programme>
+  <programme start="20270108060000 +0800" stop="20270108070000 +0800" channel="jungo.pinoy.epg">
+    <title>StarGazeMuzik</title>
+  </programme>
+  <programme start="20270108070000 +0800" stop="20270108073000 +0800" channel="jungo.pinoy.epg">
+    <title>Mr. Hashtag</title>
+  </programme>
+  <programme start="20270108073000 +0800" stop="20270108080000 +0800" channel="jungo.pinoy.epg">
+    <title>Innerview</title>
+  </programme>
+  <programme start="20270108080000 +0800" stop="20270108100000 +0800" channel="jungo.pinoy.epg">
+    <title>HallyStage</title>
+  </programme>
+  <programme start="20270108100000 +0800" stop="20270108110000 +0800" channel="jungo.pinoy.epg">
+    <title>StarGazeMuzik</title>
+  </programme>
+  <programme start="20270108110000 +0800" stop="20270108113000 +0800" channel="jungo.pinoy.epg">
+    <title>Hallypop Hits</title>
+  </programme>
+  <programme start="20270108113000 +0800" stop="20270108120000 +0800" channel="jungo.pinoy.epg">
+    <title>Hallypop Lokal</title>
+  </programme>
+  <programme start="20270108120000 +0800" stop="20270108140000 +0800" channel="jungo.pinoy.epg">
+    <title>Scream Flix</title>
+  </programme>
+  <programme start="20270108140000 +0800" stop="20270108150000 +0800" channel="jungo.pinoy.epg">
+    <title>StarGazeMuzik</title>
+  </programme>
+  <programme start="20270108150000 +0800" stop="20270108160000 +0800" channel="jungo.pinoy.epg">
+    <title>Innerview</title>
+  </programme>
+  <programme start="20270108160000 +0800" stop="20270108180000 +0800" channel="jungo.pinoy.epg">
+    <title>HallyStage</title>
+  </programme>
+  <programme start="20270108180000 +0800" stop="20270108190000 +0800" channel="jungo.pinoy.epg">
+    <title>Fanpick</title>
+  </programme>
+  <programme start="20270108190000 +0800" stop="20270108193000 +0800" channel="jungo.pinoy.epg">
+    <title>Hallypop Hits</title>
+  </programme>
+  <programme start="20270108193000 +0800" stop="20270108200000 +0800" channel="jungo.pinoy.epg">
+    <title>Hallypop Lokal</title>
+  </programme>
+  <programme start="20270108200000 +0800" stop="20270108220000 +0800" channel="jungo.pinoy.epg">
+    <title>Scream Flix</title>
+  </programme>
+  <programme start="20270108220000 +0800" stop="20270108230000 +0800" channel="jungo.pinoy.epg">
+    <title>StarGazeMuzik</title>
+  </programme>
+  <programme start="20270108230000 +0800" stop="20270108233000 +0800" channel="jungo.pinoy.epg">
+    <title>Hallypop Fresh</title>
+  </programme>
+  <programme start="20270108233000 +0800" stop="20270109000000 +0800" channel="jungo.pinoy.epg">
     <title>TBA</title>
   </programme>
 </tv>
